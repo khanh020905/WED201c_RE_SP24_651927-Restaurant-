@@ -1,0 +1,275 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* header */
+
+.header {
+    display: flex;
+}
+
+.header-logo {
+    width: 50%;
+}
+
+.header-logo img {
+    width: 25%;
+    margin-left: 375px;
+}
+
+.header-search {
+    width: 50%;
+    margin-top: 56px;
+}
+
+.header-search button {
+    color: white;
+    background-color: orange;
+    border: 1px solid orange;
+    border-radius: 2px;
+    height: 20.5px;
+}
+
+/* content menu */
+
+.content-menu {
+    background-color: orange;
+}
+
+
+.content-menu ul {
+    display: flex;
+    list-style: none;
+    margin-left: 250px;
+    margin-top: -2px;
+}
+
+.content-menu li {
+    padding: 27px;
+    color: rgb(90, 64, 16);
+
+}
+
+.content-menu a {
+    text-decoration: none;
+    color: white;
+}
+
+/* content banner */
+
+.content-banner {
+    display: flex;
+}
+
+.content-banner-left {
+    width: 60%;
+}
+
+.content-banner-left img {
+    width: 97.5%;
+    margin-left: 18px;
+    height: 430px;
+}
+
+.content-banner-right {
+    width: 39%;
+    background-color: rgba(255, 123, 0, 0.137);
+}
+
+.content-banner-right h2 {
+    text-align: center;
+    color: rgba(182, 29, 29, 0.842);
+}
+
+.banner-form {
+    margin-left: 35px;
+    margin-bottom: 15px;
+}
+
+.banner-form-input-1 {
+    margin-left: 14px;
+}
+
+.banner-form-input-2 {
+    margin-left: 16px;
+}
+
+.banner-form-input-3 {
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+
+.banner-submit {
+    text-align: center;
+}
+
+.banner-submit input {
+    color: white;
+    background-color: orange;
+    border-radius: 10px;
+    padding: 11px;
+    border: 1px solid orange;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* title */
+
+.title {
+    text-align: center;
+    color: orange;
+    margin-top: 18px;
+    margin-bottom: 28px;
+}
+
+/* content 1 */
+
+.content-1-detail {
+    display: flex;
+}
+
+.content-1-left {
+    width: 45%;
+}
+
+.content-1-left img {
+    width: 90%;
+    height: 450px;
+    margin-left: 20px;
+}
+
+.content-1-right {
+    width: 55%;
+}
+
+.content-1-right img {
+    width: 30.3%;
+}
+
+.content-1-right p {
+    text-align: justify;
+    width: 95%;
+}
+
+.content-1-right-img-2 {
+    margin-left: 10px;
+}
+
+.content-1-right-img-3 {
+    margin-left: 10px;
+}
+
+.book-now {
+    text-align: center;
+    color: white;
+    background: orange;
+    width: 24%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    margin-left: 245px;
+}
+
+/* content 2 */
+
+.content-2-first {
+    display: flex;
+    gap: 10px;
+    width: 96.5%;
+    margin-left: 20px;
+    height: 250px;
+    margin-bottom: 18px;
+}
+
+.content-2-box {
+    display: flex;
+    width: 50%;
+    border: 1px solid gray;
+}
+
+.content-2-box img {
+    width: 48%;
+}
+
+.content-2-detail-1 {
+    margin-left: 18px;
+}
+
+.content-2-detail-1 div {
+    background-color: orange;
+    color: white;
+    width: 23%;
+    padding: 15px;
+    margin-left: 55px;
+    margin-top: 93px;
+    border-radius: 20px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+.content-2-detail-2 {
+    margin-left: 18px;
+}
+
+.content-2-detail-2 div {
+    background-color: orange;
+    color: white;
+    width: 27%;
+    padding: 15px;
+    margin-left: 57px;
+    margin-top: 115px;
+    border-radius: 20px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+.content-2-second {
+    display: flex;
+    gap: 10px;
+    width: 96.5%;
+    margin-left: 20px;
+    height: 250px;
+    margin-bottom: 18px;
+}
+
+.content-2-detail-3 {
+    margin-left: 18px;
+}
+
+.content-2-detail-3 div {
+    background-color: orange;
+    color: white;
+    width: 23%;
+    padding: 15px;
+    margin-left: 55px;
+    margin-top: 93px;
+    border-radius: 20px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+.content-2-detail-4 {
+    margin-left: 18px;
+}
+
+.content-2-detail-4 div {
+    background-color: orange;
+    color: white;
+    width: 35%;
+    padding: 15px;
+    margin-left: 59px;
+    margin-top: 115px;
+    border-radius: 20px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+
+/* footer */
+
+.footer{
+    text-align: center;
+    background-color: rgba(182, 29, 29, 0.253);
+    padding: 10px;
+    margin-top: 10px;
+}
